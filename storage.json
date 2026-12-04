@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "itemName": "go to shopping",
+      "priority": 4,
+      "isdone": false
+    },
+    {
+      "itemName": "study",
+      "priority": 1,
+      "isdone": false
+    },
+    {
+      "itemName": "go for a walk",
+      "priority": 5,
+      "isdone": false
+    }
+  ]
+}
